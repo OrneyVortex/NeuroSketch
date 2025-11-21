@@ -1,0 +1,5 @@
+{
+  "name": "Copy of NeuroSketch RNN",
+  "description": "An interactive RNN visualizer that learns to recognize handwritten digits in the browser using TensorFlow.js.",
+  "requestFramePermissions": []
+}
